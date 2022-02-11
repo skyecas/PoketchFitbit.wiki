@@ -7,7 +7,7 @@ The watch face for the Versa 1, 2, and Lite, can be found [here](https://gallery
 Development for other Versa devices is ongoing.
 
 ## Digital Clock
-![Digital Clock Face](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_DigitalClock.png)
+![Digital Clock Face](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_DigitalClock.png)
 
 ### Use
 
@@ -20,7 +20,7 @@ Displays the current time in 24hour format.
 Additionally, the pikachu in the lower left corner will swap between two different forms for day and night.
 
 ## Pedometer
-![Pedometer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_Pedometer.png)
+![Pedometer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Pedometer.png)
 
 ### Use
 
@@ -37,7 +37,7 @@ Note: Only updates when the display is turned on, or if you switch back from a d
 Note: Requires access to step data.
 
 ## Stats View
-![Stats view](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_Stats.png)
+![Stats view](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Stats.png)
 
 ### Use
 
@@ -103,7 +103,7 @@ Note: Additional information on AZM is shown [here](https://help.fitbit.com/arti
 
 
 ## Counter
-![Counter](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_Counter.png)
+![Counter](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Counter.png)
 
 ### Use
 
@@ -119,7 +119,7 @@ Hold the "+" button for 1 second or more to reset to zero.
 
 
 ## Analogue Clock
-![Analogue Clock](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_AnalogueClock.png)
+![Analogue Clock](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_AnalogueClock.png)
 
 ### Use
 
@@ -130,7 +130,7 @@ Shows the current time, in analogue format.
 Looks nice.
 
 ## Calendar
-![Calendar](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_Calendar.png)
+![Calendar](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Calendar.png)
 
 ### Use
 
@@ -149,7 +149,7 @@ If using weeks begining with sunday, the row corresponding to sunday will be lig
 If using weeks begining with monday, the rows corresponding to the weekend will be lighter.
 
 ## Timer
-![Timer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/screenshots/App_View_Timer.png)
+![Timer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Timer.png)
 
 ### Use
 
