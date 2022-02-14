@@ -17,7 +17,9 @@ Shows the time
 
 Displays the current time in 24hour format.
 
-Additionally, the pikachu in the lower left corner will swap between two different forms for day and night.
+Additionally, the mascot in the lower left corner will swap between two different forms for day and night.
+
+Can switch the mascot between showing a Pikachu or an Eevee in the settings of the watch.
 
 ## Pedometer
 ![Pedometer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Pedometer.png)
@@ -49,19 +51,17 @@ Unlike the original poketch, which showed the stats on your pokemon team, this a
 
 Shows the power as a percentage.
 
-#### Steps taken
+#### Heart rate
 
-Shows your total steps taken.
+Shows your current heart rate
 
-The bar below shows your progress towards your daily goal.
+The bar below shows your heart rate as a percentage of your maximum (Using 211 - 0.64*age)
 
-The icon will change slightly when you have reached your goal.
+Note: Requires access to heart rate data, and user profile.
 
-Note: Requires access to step data.
+#### Distance travelled
 
-#### Distance traveled
-
-Shows your total distance traveled in metres.
+Shows your total distance travelled in metres.
 
 The bar below shows your progress towards your daily goal.
 
@@ -127,7 +127,27 @@ Shows the current time, in analogue format.
 
 ### Features
 
-Looks nice.
+Looks nice. Has a pokeball at the 12 O'Clock location
+
+## Move Calculator
+
+### Use
+
+Check how effective a move will be!
+
+### Features
+
+Shows the effectiveness multiplier in the top left, and the effectiveness text in the bottom right.
+
+Bottom left button selects which type your move is:
+
+Tap the button to increment the type (cycles through all 18).
+
+Hold the button for 1 second or more to reset to "Normal" typing.
+
+Top right buttons selects the opponents type:
+
+Same Tap/Hold rules as above, except you can select two this time.
 
 ## Calendar
 ![Calendar](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Calendar.png)
