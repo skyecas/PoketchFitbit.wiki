@@ -4,7 +4,7 @@ The following is a list of poketch apps, and their features.
 
 The watch face for the Versa 1, 2, and Lite, can be found [here](https://gallery.fitbit.com/details/c69cadcb-a312-4be3-a51f-681b259364c4)
 
-Development for other Versa devices is ongoing.
+The Watch face for the Versa 3, and Sense, can be found [here](https://gam.fitbit.com/apps/87e6d25cbcb2)
 
 ## Digital Clock
 ![Digital Clock Face](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_DigitalClock.png)
