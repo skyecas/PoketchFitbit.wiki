@@ -7,7 +7,7 @@ The watch face for the Versa 1, 2, and Lite, can be found [here](https://gallery
 The Watch face for the Versa 3, and Sense, can be found [here](https://gam.fitbit.com/apps/87e6d25cbcb2)
 
 ## Digital Clock
-![Digital Clock Face](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_DigitalClock.png)
+![Digital Clock Face](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.14.png)
 
 ### Use
 
@@ -22,7 +22,7 @@ Additionally, the mascot in the lower left corner will swap between two differen
 Can switch the mascot between showing a Pikachu or an Eevee in the settings of the watch.
 
 ## Pedometer
-![Pedometer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Pedometer.png)
+![Pedometer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.19.png)
 
 ### Use
 
@@ -39,7 +39,7 @@ Note: Only updates when the display is turned on, or if you switch back from a d
 Note: Requires access to step data.
 
 ## Stats View
-![Stats view](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Stats.png)
+![Stats view](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.23.png)
 
 ### Use
 
@@ -103,7 +103,7 @@ Note: Additional information on AZM is shown [here](https://help.fitbit.com/arti
 
 
 ## Counter
-![Counter](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Counter.png)
+![Counter](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.28.png)
 
 ### Use
 
@@ -119,7 +119,7 @@ Hold the "+" button for 1 second or more to reset to zero.
 
 
 ## Analogue Clock
-![Analogue Clock](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_AnalogueClock.png)
+![Analogue Clock](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.31.png)
 
 ### Use
 
@@ -130,6 +130,8 @@ Shows the current time, in analogue format.
 Looks nice. Has a pokeball at the 12 O'Clock location
 
 ## Move Calculator
+
+![Move Calc](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.36.png)
 
 ### Use
 
@@ -150,7 +152,7 @@ Top right buttons selects the opponents type:
 Same Tap/Hold rules as above, except you can select two this time.
 
 ## Calendar
-![Calendar](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Calendar.png)
+![Calendar](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.41.png)
 
 ### Use
 
@@ -169,7 +171,7 @@ If using weeks begining with sunday, the row corresponding to sunday will be lig
 If using weeks begining with monday, the rows corresponding to the weekend will be lighter.
 
 ## Timer
-![Timer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_View_Timer.png)
+![Timer](https://github.com/SK1Y101/PoketchFitbit/blob/main/FitbitPoketch-Export/SDK4.3/screenshots/App_Views/Screenshot%202022-02-16%20at%2013.11.46.png)
 
 ### Use
 
